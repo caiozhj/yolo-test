@@ -1,0 +1,12 @@
+tracker_type: botsort
+track_high_thresh: 0.2
+track_low_thresh: 0.05
+new_track_thresh: 0.45  # ⬆️ Mais alto para evitar IDs novos
+track_buffer: 120       # ⬆️ Mantém tracks por 4 segundos (30fps)
+match_thresh: 0.6
+fuse_score: True
+gmc_method: sparseOptFlow
+proximity_thresh: 0.25  # ⬇️ Menos exigência espacial
+appearance_thresh: 0.5  # ⬇️ Similaridade mais branda
+with_reid: True         # ✅ CRÍTICO
+model: "yolo11n-cls.pt" # ⬆️ Modelo específico para ReID
